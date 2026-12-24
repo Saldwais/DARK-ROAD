@@ -1,2 +1,19 @@
-# DARK-ROAD
-DARK ROAD | الطريق المظلم — an independent browser-based open-world police investigation game set in Washington State. Play the game, follow development, and share feedback.
+# DARK ROAD | الطريق المظلم
+
+An independent, browser-based open-world police investigation game set in Washington State, USA.
+
+## 🎮 Play now
+
+[**Launch DARK ROAD**](https://dark-road-2003.novelmouse2.chatgpt.site/game)
+
+Explore an atmospheric Pacific Northwest setting with driving, investigations, free-roam exploration, and a story-driven campaign. The current experimental release includes Arabic gameplay; desktop and mobile device performance and controls are still being tested. No download is required.
+
+## Feedback
+
+If you try the game, share your device, browser, and what worked or didn’t work through [GitHub Issues](https://github.com/Saldwais/DARK-ROAD/issues).
+
+## Project status
+
+This repository is a public showcase and feedback hub, not a release of the game’s source code. The playable build is hosted separately.
+
+Created by [Saleh Aldwais](https://github.com/Saldwais).
