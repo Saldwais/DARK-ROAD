@@ -1,6 +1,8 @@
 # DARK ROAD | الطريق المظلم
 
-![DARK-ROAD marketing illustration](docs/marketing/project-cover.jpg)
+[![DARK-ROAD project showcase and documented evidence](docs/marketing/project-evidence.jpg)](https://just1more.games/games/dark-road)
+
+**[Explore the documented evidence](https://just1more.games/games/dark-road)** · [View original project artwork](docs/marketing/project-cover.jpg)
 
 An independent, browser-based open-world police investigation game set in Washington State, USA.
 
