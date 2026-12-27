@@ -1,5 +1,7 @@
 # DARK ROAD | الطريق المظلم
 
+![DARK-ROAD marketing illustration](docs/marketing/project-cover.jpg)
+
 An independent, browser-based open-world police investigation game set in Washington State, USA.
 
 ## 🎮 Play now
